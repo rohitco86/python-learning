@@ -1,0 +1,233 @@
+Translator
+Interpreters => PHP, JavaScript, Python
+Compliers => C, C++, Java, C#.net
+
+
+Source Code	===> Interpreter
+	   	     Code is Translated line by line 
+
+
+
+
+
+
+Compliers ==> C, C++, Java, C#.net
+
+
+				If no issues, translate
+Source Code 	==> Complier ==> 		intermediate file ==> execution
+		    Scan the Whole code Top to Bottom
+			List of all the errors
+
+Compiler once ==> Execute anytime anywhere anyhow
+
+----------------------------------------------------------------------------------------------
+
+Features of Python 
+1. Easy to Learn: Python has simple syntax and is easy to read, write, and understand.
+
+2. Open Source: Python is free to use, modify, and distribute.
+
+3. Interpreted: Python code is executed by an interpreter without requiring a separate manual compilation step.
+
+4. General Purpose, Multi-paradigm: Python can be used for different applications and supports procedural, object-oriented, and functional programming.
+
+5. Supported by Multiple Libraries: Python provides many libraries that make programming tasks easier and faster.
+
+6. Cross Platform: Python programs can run on different operating systems like Windows, Linux, and macOS.
+
+7. Dynamically Typed: Python automatically identifies the data type of a variable without requiring us to declare it.
+
+8. Large Community: Python has a large community of developers who provide support, tutorials, solutions, and learning resources.
+
+--------------------------------------------------------------------------------------------------
+
+Ways to write program in python
+1. Script Mode = Write the complete program and save the file with the extension as .py (Write large programs, share with others, useful for project and creating applications).
+2. Interactive Mode = Write the python program and get the result instantly for each line, can be implemented using Jupyter notebook, with colab.
+
+-------------------------------------------------------------------------------------------------
+In Python String can be enclosed in single quotes or double quotes      
+After print() function, a line break is added by default
+
+#### \n is a special character to add a new line							
+Input Code:-
+print("Line 1\nLine 2\nLine 3")
+
+output:-
+Line 1
+Line 2
+Line 3
+-----------------------------------------------------------------------------------------------
+
+#### Multipline Instructions
+
+By default, python consider one line as single instruction.
+
+If we want to span, Multiple line as the single instruction we can use following methods:
+1. Enclose the string in triple single or double qoutes
+2. use \ in the current to continue on next line
+3. Enclose the instruction within the brackets
+
+Input Code:-
+print('''Today is Thursday.
+It is a sunny day.
+Feeling happy.
+      ''')
+
+Output:-
+Today is Thursday.
+It is a sunny day.
+Feeling happy.
+-----------------------------------------------------------------------------------------------
+
+1. Varibales
+Are the named memory location use to store the data.
+
+Delcare  the variable 
+variable_name = value
+
+Input Code:-
+a=10
+print(a)
+
+output:-  10
+-----------------------------------------------------------------------------------------------
+Every variabale has 3 characteristics:
+1. Name/Identifier
+2. value/Data
+3. Data Type
+
+### Data Type
+Data Type tells about type of the value stored in the variable. we dont define the data type explicitly like int a = 5; like sql, 
+It is implicitly decided by the interpreted based on the value stored.
+
+In python, Data Types can be:
+1. Basic
+    - numric (int, float)
+    - string (str)
+    - boolean
+2. Advanced
+   - list
+   - tuple
+   - set 
+   - dictionary
+
+a = 10
+type(a) 
+
+output ==> int
+
+a = 87.87
+type(a)
+
+output ==> Float
+
+a = 'Rohit'
+type(a)
+
+output ==> String
+
+a = True
+type(a)
+
+output ==> Boolean
+
+We can see here that as we change the value of the variable the data type is changed accordingly for the same variable. 
+That's Why python Dynamically Typed Language.
+-----------------------------------------------------------------------------------------------
+
+1.Declaring multiple variables with same value in single instruction.
+
+Input:-
+a = b = 10
+print(a,b)
+
+output code:-  10 10
+
+2.Multiple Variables declared in single variable 
+
+Input:-
+x, y, z = 90, 44, 26
+print(x, y, )
+
+Output Code:- 90 44
+--------------------------------------------------------
+
+### print() function
+used to display the output
+
+### sep
+we can define the symbol that will seprate indivial output, by default it is single space
+
+#### end
+We can define the end of the print output , by default it is \n
+
+Input:-
+print(x, y, z, sep="_")
+
+Output Code:- 90_44_26
+--------------------------------------------------------
+
+Input:-
+print(x, end=' ')
+print(y, end=' ')
+print(z)
+
+output:- 90 44 26
+--------------------------------------------------------
+
+Input:-
+Product_name = 'Apple'
+quantity = 20
+price = 25000
+print(Product_name, quantity, price, sep=' | ',
+      end=' Please visit again')
+
+output:- Apple | 20 | 25000 Please visit again
+-----------------------------------------------------------------------------------------------
+
+### Rules to define the variable name
+1. Variable name can consist of only alphabets(Uppercase/Lowercase), Digits, Undercorse.
+2. Variables name cannot start with digits, it needs to start with alphabets (Uppercase/Lowercase), Undercorse.
+3. Variable name cannot contain space and special characters.
+4. Keywords cnnot be used as variable names.
+5. Variables name as case sensitive.
+
+name12_123 = 'Rohit'
+ClassName = ''
+i1=0
+_a=0
+_=9
+__=2
+school_name=''
+--------------------------------------------------------
+
+### Comments in Python
+Are used to add the explanation in code and can also be used to make some code unexecutable.
+1. Single line comment ==> # comment (shortcut key to put & remove ctrl + /)
+2. Multi-Line comment ==> ''' comment '''
+
+# Single line comment
+''' Multiline Comment'''
+print('Understand comment')
+# print('Ignore') -- single comment for shortcut key (ctrl +/)
+--------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		    

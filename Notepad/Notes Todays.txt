@@ -1,0 +1,225 @@
+MarkDown:-
+
+#### if-elif-else statement 
+<pre>
+if condition_1:
+    statement_1
+elif condition_2
+    statment_2
+elif condition_3
+    statment_3
+......
+......
+else
+    statment_if_all_are_false
+</pre>
+
+
+Code:-
+1. # Check if the user has entered positive or negative number
+num = int(input('Enter any number'))
+
+if num > 0:
+    print('you have entered positive number')
+elif num < 0:
+    print('You have entered Negative Number')
+else:
+    print('You have entered Zero')
+
+Output:-
+You have entered Zero
+
+--------------------------------------------------------------------------------------
+
+2. # Check the marks of the student and assign the grade 
+# Marks             Grade
+# >=90                   A
+# <90 to >=70            B
+# <70 to >=50            C
+# <50 to >=35            D
+# <35                    Fail
+
+marks = int(input('Enter your Marks'))
+
+if marks >= 90:
+    print('Grade A')
+elif marks >= 70:
+    print('Grade B')
+elif marks >= 50:
+     print('Grade C')
+elif marks >= 35:
+     print('Grade D')
+else:
+     print('Fail')
+
+Output:- Grade B
+--------------------------------------------------------------------------------------
+
+3. # Accept two number and an operator (+, -, *, /).
+# Perform the calculation based on the operator entered.
+
+num1 = int(input('Enter First Number'))
+num2 = int(input('Enter Second Number'))
+operator =input('Enter any operator(+, -, *, /)')
+
+if operator == '+':
+    print('Result', num1 + num2)
+elif operator == '-':
+    print('Result', num1 - num2)
+elif operator == '*':
+    print('Result', num1 * num2)
+elif operator == '/':
+    print('Result', num1 / num2)
+else:
+    print('Result is not valid')
+
+Output:- Result 4
+--------------------------------------------------------------------------------------
+
+4. # Accept weight in kilograms and height in metres. Calculate BMI.
+# BMI = Weight / Height ** 2
+# Below  18.05 -> Underweight
+# 18.5 to 24.9 -> Normal
+#  25 to 29.9 -> Overwight
+# 30 and above -> obese
+
+weight = float(input(' Enter the weight'))
+height = float(input('Enter the height'))
+bmi = round(weight / (height ** 2), 2)
+
+if bmi <= 18.05:
+    print(f'BMI ={bmi} you need more fuel! your body is running on low battery')
+elif bmi <= 24.9:
+    print(f'BMI ={bmi} All system are running smoothly. Keep it up!')
+elif bmi <= 29.9:
+    print(f'BMI ={bmi} you body is storing some extra backup energy!')
+else:
+    print(f'BMI ={bmi} Your body has unlocked extra storage space!')
+
+output:- BMI =3.41 you need more fuel! your body is running on low battery
+--------------------------------------------------------------------------------------
+
+MarkDown:-
+
+#### Logical Operators
+- and (Combine the condition, will retrun true only if all the condition are true)
+- or (Combine the condition, will retrun if any one condition is true)
+- not (reverse the result of a condition)
+
+Code:- 
+1. # Take the age from the user and tell if the user is eligiable to vote or not.
+# Valid age is between 18 and 60
+
+age = int(input('Enter the age'))
+if age >= 18 and age <= 60:
+    print('Eligiable to vote')
+else:
+    print('Not Eligiable to vote')
+
+
+Output :- Not Eligiable to vote
+--------------------------------------------------------------------------------------
+
+2. # A student can attend the exam if attendance is at least 75% and fees is paid
+attendance = float(input('Enter the attendance percentage'))
+fees_paid = input('Have you paid fees ? (y/n)')
+
+if attendance >= 75 and fees_paid == 'y':
+    print('You can attend the exam')
+else:
+    print('You Cant attend the exam')
+
+Output:- You Cant attend the exam
+--------------------------------------------------------------------------------------
+
+3. # A customer will receive a discount if they are member or their shopping amount is above 4000
+
+amount = float(input('Enter the total amount'))
+member = input('Are you a member? (y/n)')
+
+if member == 'y' or amount > 4000:
+    print('Discount Available')
+else:
+    print('No Discount')
+
+Output:- No Discount
+--------------------------------------------------------------------------------------
+
+Markdown:-
+
+#### Nested If statement
+
+A nested if means placing an if statement inside another if statement.
+<pre>
+if condition_1:
+    if condition_2:
+        statement_1
+    else:
+        statement_2
+else:
+    statement_3
+</pre>
+- Condition_1 is True and condition_2 is also True, statement_1 is executed
+- codition_1 is True, but condition_2 is False, statement_2 is executed
+- condition_1 is False, statement_3 is executed
+
+1. Code:-
+
+withdrawal_amount = float(input('Enter the Amount you want to withdraw'))
+balance = 5000
+
+if withdrawal_amount > 0:
+    if withdrawal_amount <= balance:
+        balance = balance - withdrawal_amount  ------ This line is also written as (balance -= withdrawal_amount)
+        print('Withdrawal Successful')
+        print('Remaning Balance:', balance)
+    else:
+        print('Insufficient balance')
+else:
+    print('Invalid Amount')
+
+
+Output:- Withdrawal Successful
+	Remaning Balance: 1000.0
+--------------------------------------------------------------------------------------
+Markdown:-:-
+
+#### Short-hand If Statement
+Short-hand if statement allows to write an if statement in a single line only when we have one statement to executed.
+<pre>
+if condition: statement
+</pre>
+
+Code:-
+age = 20
+if age >= 18: print('you are an adult')
+
+Output:- you are an adult
+
+--------------------------------------------------------------------------------------
+                              *** Lesson-2 Operator (previous File) Continue *** 
+
+Markdown:-
+
+#### Assignment Operator
+Assign the value to the variable 
+eg:- x = 10
+Value 10 is assigned to variable x
+
+#### Compound Assignment Operators
+Used to perform arthmetic operation and update the variable's in a single statement without writing the name of the variable twice.
+eg:- x = x + 5  → x + 5
+rate = rate * price  → rate *= price
+
+
+
+
+
+
+
+
+
+
+
+
+

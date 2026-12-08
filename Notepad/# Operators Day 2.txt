@@ -1,0 +1,139 @@
+# Operators
+To operator on values (operands)
+
+### Types of Operators
+1. Arithmetic 
+2. conditional
+3. Logical
+4. Assignment
+5. Membership
+6. Identity
+
+# Arithmetic Operators in Python
+1. + – Addition
+2. - – Subtraction
+3. * – Multiplication
+4. / – Division
+5. % – Modulus (Remainder)
+6. // – Floor/Integer Division
+7. ** – Exponentiation (Power of)
+
+1. #Addition
+a = 10
+b = 5
+a + b
+
+output:- 15
+
+2. #Sbtraction
+a = 10
+b = 20
+a - b
+
+Output:- -10
+
+3. #Multiplication
+a * b
+
+Output:- 200
+
+4. #Division
+a / b
+
+Output:- 0.5
+
+5. #Integer Devision
+a // b
+
+Output:- 0
+
+6. #Modulus (Remainder)
+a % b
+
+7. #Power of
+a ** b
+
+Ouput:- 100000000000000000000
+------------------------------------------------------------------------------------------------
+### Type Casting
+Changing the datatype of the variable from one type tp another
+1. Implicit - Interpreter will convert the datatype while doing the operation wherever appropriate.
+Eg. Converting int into float while performing operation between int and float.
+
+2. Explicit - Programmer will define the type in which data is to be converted. Here we will use built in functions like int(), float(), bool() and str()
+
+1. Implicit 
+a=False
+b=True
+print(a + b)
+print(a - b)
+print(a / b)
+print(a * b)
+print(a//b)
+print(a % b)
+print(a**b)
+
+output:-
+1
+-1
+0.0
+0
+0
+0
+0
+---------------------------------------------------
+2. a = 'Hello'
+   b = 'World'
+   print(a + b) # This is also called Concatenate 
+   print(a * 10) # this is called repeatation
+
+Output:-
+HelloWorld
+HelloHelloHelloHelloHelloHelloHelloHelloHelloHello
+----------------------------------------------------------------------------------------------------
+
+2. Explicit
+
+1. marks = 90.35
+type(marks)
+
+output:-float
+
+2. marks = int(90.35)
+print(marks)
+type(marks)
+
+output:- 90, int
+----------------------------------------------------
+
+### Input() Function
+Taking the input value from the user
+
+1. name = input()
+print(name)
+
+output:- Rohit 
+
+2. name = input('Enter Your Name')
+print(name)
+
+output:- Rohit Sharma
+----------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,12 @@
+pass Statement
+
+if X > 50:
+	pass
+else:
+	pass
+
+for I in range(1, 10):
+	pass
+
+def demo():
+	pass
